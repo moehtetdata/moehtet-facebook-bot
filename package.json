@@ -1,0 +1,1 @@
+{"description":"MoeHtetTech Facebook Page Bot — AI auto-replies to Messenger inbox and post comments (Gemini)","engines":{"node":">=18"},"license":"MIT","main":"server.js","name":"moehtet-facebook-bot","scripts":{"start":"node server.js"},"version":"1.0.0"}
